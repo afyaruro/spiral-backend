@@ -1,0 +1,9 @@
+token_created: "Token created successfully"
+token_create_error: "Error creating token"
+
+token_found: "Token retrieved successfully"
+token_not_found: "Token not found"
+token_user_error: "Error finding token"
+
+token_updated: "Token updated successfully"
+token_update_error: "Error updating token"

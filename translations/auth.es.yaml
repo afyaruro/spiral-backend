@@ -1,0 +1,6 @@
+token_required: "El token es requerido"
+token_invalid: "Token inválido o expirado"
+token_forbidden: "No tienes permisos para realizar esta acción"
+invalid_credentials: "Contraseña incorrecta"
+auth_error: "Error en la autenticación"
+session_closed: "La sesión ha finalizado"

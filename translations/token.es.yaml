@@ -1,0 +1,20 @@
+# Repository
+
+# CreatedTokenQuery.php
+token_created_query_success: "Token creado correctamente"
+token_create_query_error: "Error al crear token"
+
+# TokenFindByIdQuery.php
+token_find_by_id_query_found: "Token obtenido correctamente"
+token_find_by_id_query_not_found: "Token no encontrado"
+token_find_by_id_query_error: "Error al buscar token"
+
+# TokenInvalidateSessionQuery
+token_invalidate_session_query_not_found: "La sesión no fue encontrada"
+token_invalidate_session_query_invalid: "La sesión fue finalizada correctamente"
+token_invalidate_session_query_error: "Error al finalizar la sesión"
+
+# TokenInvalidateAllSessionsQuery
+token_invalidate_all_sessions_query_not_found: "No se encontraron sesiones activas"
+token_invalidate_all_sessions_query_invalid: "Todas las sesiones fueron finalizadas correctamente"
+token_invalidate_all_sessions_query_error: "Error al finalizar las sesiones"

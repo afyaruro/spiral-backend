@@ -1,0 +1,9 @@
+Tipos de usuarios: ADMIN, USER
+
+
+Los permisos se agregan a util permissions. mas adelante cuando escale va tocar hacer un scrip para cambiar agregar o eliminar permisos de todos o un usuario pero la arquitectura lo permitira por como esta diseñado.
+
+backend antes de responder
+->format(DateTime::ATOM)
+
+new Date(revoked_at).toLocaleString()  en js
